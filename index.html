@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quicklist</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="app">
+    <button class="back">← Voltar</button>
+
+    <h1>Compras da semana</h1>
+
+    <div class="add-area">
+      <input id="itemInput" type="text" placeholder="Adicione um novo item">
+      <button id="addBtn">Adicionar item</button>
+    </div>
+
+    <ul id="itemList"></ul>
+
+    <div id="alert" class="alert hidden">
+      <span>O item foi removido da lista</span>
+      <button id="closeAlert">×</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
